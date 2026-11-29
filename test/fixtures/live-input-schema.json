@@ -1,9 +1,9 @@
 {
   "_provenance": {
     "actorId": "LIpwlgfE3LaQBaXd4",
-    "buildId": "HaUAyqkBD4UHjs7iA",
-    "buildNumber": "0.1.4",
-    "readAt": "2026-10-01T11:21:08.939Z"
+    "buildId": "qR1fhd9GxZEj1nN73",
+    "buildNumber": "0.1.24",
+    "readAt": "2026-11-29T09:52:06.719Z"
   },
   "title": "Expert Witness Directory input",
   "description": "Filter expert witness and medico-legal directory records by specialty, region, country, and source. Every filter is optional.",
@@ -301,6 +301,13 @@
       "description": "Named key-value store in your account that keeps expert records between runs. Reuse the same name for feed mode.",
       "editor": "textfield",
       "default": "expert-witness-directory-store"
+    },
+    "max_charge_usd": {
+      "title": "Maximum charge for this run (USD)",
+      "type": "number",
+      "description": "Optional. The run writes no row whose worst case cost would take this run's total past this amount in USD, and keeps every row already charged. Leave it empty for no cap of your own; the maximum cost per run set in Apify is honored either way.",
+      "editor": "number",
+      "minimum": 0
     }
   }
 }

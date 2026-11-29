@@ -65,6 +65,7 @@ Find expert witnesses and medico-legal assessors in the United States and Austra
 | `verifyNppes` | boolean | no | Off by default. Checks each US record against the free NPPES monthly file and adds `npi` and `nppes_status`. NPPES carries no email. |
 | `maxItems` | integer | no | Stop after this many output rows. Default 100. `0` means no cap. A capped run never marks listings as removed. |
 | `persistStoreName` | string | no | Named key-value store in your Apify account that keeps expert records between runs. Default `expert-witness-directory-store`. Reuse the same name for feed mode. |
+| `max_charge_usd` | number | no | Optional spending cap for this call, in USD. The run writes no row whose worst case cost would take its total past this amount and keeps every row already charged. Empty relies only on the maximum cost per run set in Apify. |
 
 Nothing is required. A call with no inputs reads all 18 sources and returns up to 100 experts.
 
