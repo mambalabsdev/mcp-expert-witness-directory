@@ -1,0 +1,25 @@
+{
+  "name": "mcp-expert-witness-directory",
+  "version": "1.1.4",
+  "description": "MCP server for the Mamba Labs Expert Witness Directory actor on Apify. Expert witness and medico-legal directory records for the United States and Australia, one deduplicated record per person.",
+  "mcpServers": {
+    "mcp-expert-witness-directory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-expert-witness-directory"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
