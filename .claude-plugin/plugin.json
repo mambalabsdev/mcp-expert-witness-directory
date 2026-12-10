@@ -1,0 +1,48 @@
+{
+  "name": "mamba-expert-witness-directory",
+  "displayName": "Expert Witness Directory",
+  "version": "1.1.4",
+  "description": "Expert witness and medico-legal directory records for the US and Australia, one row per person.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/expert-witness-directory",
+  "repository": "https://github.com/mambalabsdev/mcp-expert-witness-directory",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "expert-witness",
+    "medico-legal",
+    "legal-directory",
+    "lead-generation",
+    "apify",
+    "clay"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/expert-witness-directory",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-expert-witness-directory/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-expert-witness-directory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-expert-witness-directory@1.1.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
