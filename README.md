@@ -45,6 +45,10 @@ Get an Apify token at [console.apify.com/account/integrations](https://console.a
 
 The actor never guesses an email. `published_email` is empty unless a source page printed an address, and `email_source` names the page.
 
+## Contact channels
+
+Every row carries `contact_channels` (any of `email`, `phone`, `website`) and `contact_channel_count` (0 to 3), read from the fields the record already holds, so you can sort experts by how many ways you can reach them.
+
 ## Source terms
 
 Several sources publish terms that restrict automated collection, reproduction, commercial use, or soliciting the people they list. The [actor README](https://apify.com/mambalabs/expert-witness-directory) gives the terms posture of each source as it was published when the actor was built. The actor reports the terms; it does not decide for you. Make your own call for your use case, and take legal advice where it matters.
